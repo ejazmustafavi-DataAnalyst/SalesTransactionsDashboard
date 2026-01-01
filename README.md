@@ -1,4 +1,4 @@
-Sales Transactions Dashboard | Data Analytics Project
+#Sales Transactions Dashboard | Data Analytics Project
 
 I’m excited to share my latest Sales Transactions Dashboard, built to deliver clear, actionable insights for business decision-making using interactive data visualization.
 
